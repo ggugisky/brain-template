@@ -23,4 +23,3 @@
 - `brain/reference/`: 고정 참고문서
 - `brain/index.md`: 전체 인덱스
 - `brain/log.md`: 변경 이력
-
