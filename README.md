@@ -13,14 +13,14 @@
 
 1. 개인 GitLab 저장소를 생성한다.
 2. 이 템플릿 구조를 복사하거나 clone 한다.
-3. `brain/` 아래 파일과 폴더를 개인 저장소에 반영한다.
-4. Obsidian으로 `brain/` 폴더를 Vault로 연다.
-5. Momo가 답변 전에 `brain/`을 먼저 검색하도록 설정한다.
+3. `raw/`, `wiki/`, `reference/`, `index.md`, `log.md`를 개인 저장소에 반영한다.
+4. Obsidian으로 저장소 루트 폴더를 Vault로 연다.
+5. Momo가 답변 전에 `index.md`와 관련 위키를 먼저 검색하도록 설정한다.
 
 ## 권장 디렉터리
 
-- `brain/raw/`: 원문, 링크, 초안, 메모
-- `brain/wiki/`: 정리된 위키
-- `brain/reference/`: 고정 참고문서
-- `brain/index.md`: 전체 인덱스
-- `brain/log.md`: 변경 이력
+- `raw/`: 원문, 링크, 초안, 메모
+- `wiki/`: 정리된 위키
+- `reference/`: 고정 참고문서
+- `index.md`: 전체 인덱스
+- `log.md`: 변경 이력
