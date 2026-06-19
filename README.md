@@ -7,6 +7,7 @@
 - `brain-first` 규칙으로 답변 전에 저장소 내용을 먼저 확인하게 한다.
 - raw data, wiki, reference를 분리해 누적 지식을 안정적으로 관리한다.
 - GitLab + Obsidian + Momo 동기화 흐름을 기본 전제로 둔다.
+- raw는 즉시 저장하고, wiki는 세션 종료나 안정화 후 승격한다.
 
 ## 초기 사용 순서
 
